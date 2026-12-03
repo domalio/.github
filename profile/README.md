@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="domalio-lockup-dark.svg">
-    <img src="domalio-lockup-light.svg" alt="domalio" width="360">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/domalio/.github/main/profile/domalio-lockup-dark.svg">
+    <img src="https://raw.githubusercontent.com/domalio/.github/main/profile/domalio-lockup-light.svg" alt="domalio" width="360">
   </picture>
 </p>
 
